@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Nidhi</title>
+<meta name="claude:search" content="A step-by-step love proposal page from Dhruvil to Nidhi with a letter, photo slideshow, reasons, a yes or no question and surprise levels: a riddle, a treasure box and hidden hearts.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Music: put your song here as music.mp3. music.wav plays if there is no mp3. -->
+<audio id="music" loop preload="auto"><source src="music.mp3" type="audio/mpeg"><source src="music.mp3" type="audio/mp3"></audio>
+<button id="mute" type="button" hidden>🔊 Music</button>
+<main>
+<section class="on"><h2>Hey Nidhi ❤️</h2><p class="shayari">Chaand se poocha, sabse pyaara kaun hai,<br>usne muskura ke bas tera naam liya.</p><p>Someone made a little world for you.</p><button data-next>Open it ✨</button></section>
+<section><h2>Our story</h2><p>Sometimes I wonder how one person can become such an important part of my life without even realising it. Since 2016, my feelings have grown from a simple crush into a love that gets stronger with every passing day. From barely knowing each other to knowing little things about each other’s lives, this journey has become one of the most beautiful parts of my life. I’ve imagined telling you how I feel a thousand times, but every time, my heart reminds me how much you mean to me. I’m not asking for a perfect love story, because I believe we’ve already lived through the beginning of one. I just want to turn all those years of unspoken feelings into a lifetime of memories. And if life gives me one wish, I wouldn’t ask to go back to 2016 and meet you again; I’d ask to walk beside you from today, tomorrow, and every day after that. Because after all these years,</p><b>I don’t just want you to be my favourite chapter; I want you to be my forever. ❤️</b></p><button data-next>Our moments 📸</button></section>
+<section><h2>Our moments</h2><div id="frame">
+  <!-- Photos: put them in the "photos" folder with these names. Add or remove lines as needed. -->
+  <img src="photos1.jpg" alt="Us, photo 1">
+  <img src="photos/2.jpg" alt="Us, photo 2">
+  <img src="photos/3.jpg" alt="Us, photo 3">
+  <img src="photos/4.jpg" alt="Us, photo 4">
+  <img src="photos/5.jpg" alt="Us, photo 5">
+  <img src="photos/6.jpg" alt="Us, photo 6">
+</div><p id="cap"></p><button class="ghost" id="prev">Previous</button><button class="ghost" id="nxt">Next</button><br><button data-next>Why you? 💕</button></section>
+<section><h2>Reasons I love you</h2><p>Tap each one.</p><ul id="reasons"></ul><button data-next>One more thing 💌</button></section>
+<section><h2>A little truth</h2><p>Nidhi, you make ordinary days feel special. Thank you for your patience, your care, and for being exactly who you are.</p><p>I may not always say it well, so I built it instead.</p><p id="since"></p><p>— Dhruvil</p><button data-next>My question</button></section>
+<section id="q"><p class="shayari">Roshni se teri waha chand rutha betha hai,<br>Maine tuje manga jabhi tuta hua tara dekha hai.</p><h2>I love you, Nidhi.<br>Will you be mine?</h2><div class="pair"><button id="yes">Yes ❤️</button><button class="ghost" id="no">No 🙃</button></div><p id="say" aria-live="polite"></p></section>
+<section><h2>You said yes! 🎉</h2><p>But wait, there’s more. Three little surprises are hiding.</p><button data-next>Show me 🎁</button></section>
+<section><h2>Solve my riddle</h2><p class="shayari">Aankhon mein dikhta hoon, lafzon mein chhupta hoon,<br>baantne se badhta hoon, dil mein hi rehta hoon.<br>Dhai akshar bhi kehte hain mujhe, batao main kaun hoon?</p><input id="ans" aria-label="Your answer" placeholder="Your answer"><button id="check">Check</button><p id="hint" aria-live="polite"></p></section>
+<section><h2>Your treasure box</h2><button class="big" id="box" aria-label="Open the box">📦</button><p id="gift">Tap to open.</p><button data-next id="after" hidden>Last surprise</button></section>
+<section><h2>Find my heart</h2><p>Only one of these beats for you.</p><div id="hearts"></div><p id="miss" aria-live="polite"></p></section>
+<section><h2>It was always yours</h2><p>My heart, my bad jokes, my last bite of dessert. All yours.</p><p>Now call me. I’m waiting to hear your voice. 📞</p></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
+
